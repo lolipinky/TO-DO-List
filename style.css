@@ -1,0 +1,15 @@
+h1 {
+    background-color: brown;
+    border:1px solid pink;
+    padding: 10px 10px;
+    margin-right: 50px;
+
+}
+
+#add-button{
+ background-color: green;
+}
+
+#clear-button{
+    background-color: red;
+}
